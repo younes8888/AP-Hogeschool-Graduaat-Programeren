@@ -7,10 +7,11 @@
             //ArrayOefeningen.ArrayTrueFalse();
             //ArrayOefeningen.ArrayExercise();
             //ArrayOefeningen.Shopping();
-            ArrayOefeningen.ChristmasShopping();
+            //ArrayOefeningen.ChristmasShopping();
+            ArrayOefeningen.lottery();
 
 
-            ArrayOefeningen.BinarySearch();
+            //ArrayOefeningen.BinarySearch();
 
 
 
