@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AP-Hogeschool-Graduaat-Programeren\\basis-programmeren\\H5\\oefeningen-05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30B8A00A-5750-B6C6-7ADF-9553D7AB4CD9}|oefeningen-05\\oefeningen-05.csproj|c:\\ap-hogeschool-graduaat-programeren\\basis-programmeren\\h5\\oefeningen-05\\oefeningen-05\\loops.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B8A00A-5750-B6C6-7ADF-9553D7AB4CD9}|oefeningen-05\\oefeningen-05.csproj|solutionrelative:oefeningen-05\\loops.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B8A00A-5750-B6C6-7ADF-9553D7AB4CD9}|oefeningen-05\\oefeningen-05.csproj|c:\\ap-hogeschool-graduaat-programeren\\basis-programmeren\\h5\\oefeningen-05\\oefeningen-05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B8A00A-5750-B6C6-7ADF-9553D7AB4CD9}|oefeningen-05\\oefeningen-05.csproj|solutionrelative:oefeningen-05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Loops.cs",
+              "DocumentMoniker": "C:\\AP-Hogeschool-Graduaat-Programeren\\basis-programmeren\\H5\\oefeningen-05\\oefeningen-05\\Loops.cs",
+              "RelativeDocumentMoniker": "oefeningen-05\\Loops.cs",
+              "ToolTip": "C:\\AP-Hogeschool-Graduaat-Programeren\\basis-programmeren\\H5\\oefeningen-05\\oefeningen-05\\Loops.cs",
+              "RelativeToolTip": "oefeningen-05\\Loops.cs",
+              "ViewState": "AgIAAHQBAAAAAAAAAIA2wIQBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:09:36.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AP-Hogeschool-Graduaat-Programeren\\basis-programmeren\\H5\\oefeningen-05\\oefeningen-05\\Program.cs",
+              "RelativeDocumentMoniker": "oefeningen-05\\Program.cs",
+              "ToolTip": "C:\\AP-Hogeschool-Graduaat-Programeren\\basis-programmeren\\H5\\oefeningen-05\\oefeningen-05\\Program.cs",
+              "RelativeToolTip": "oefeningen-05\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:09:39.398Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
